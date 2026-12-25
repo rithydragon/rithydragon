@@ -28,6 +28,7 @@ I am an IT Developer with a Bachelor's degree in Information Technology and **3+
 **Backend & APIs**
 ![Python](https://shields.io)
 ![FastAPI](https://shields.io)
+![Django](https://shields.io)
 ![Node.js](https://shields.io)
 ![Express.js](https://shields.io)
 
@@ -49,8 +50,17 @@ I am an IT Developer with a Bachelor's degree in Information Technology and **3+
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Developer Portfolio** | Personal portfolio showcasing web applications, technical systems, and case studies. | Nuxt, Vue, Tailwind CSS | [Live Demo](https://riththydragon.site) |
-| **Business System & Reporting** | Custom data analysis, report builder design, and API-to-database business integrations. | FastAPI, Vue, MySQL | `[Add Repo Link]` |
-| **POS & Inventory Web App** | Web-based point-of-sale and inventory tracking system built for smooth daily operations. | Nuxt, Node.js, MongoDB | `[Add Repo Link]` |
+| **Telegram Bot System** | Automated Telegram bot integrated with a backend system for streamlined workflows. | Python, Django, Telegram API | [Source Code](https://github.com) |
+| **IT Content & Nuxt Docs** | Structured technical documentation and IT content hub built with Vue/Nuxt. | Vue, Nuxt, Markdown | [Source Code](https://github.com) |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://vercel.app" alt="rithydragon's GitHub stats" height="165" />
+  <img src="https://vercel.app" alt="Top Languages" height="165" />
+</p>
 
 ---
 

@@ -65,6 +65,53 @@ support and system administration.
 
 ---
 
+## 🚀 Featured Projects
+
+> ℹ️ Sample links and demo logins for illustration only.
+
+### 🏆 Award-Winning Web Application
+Built together with a team.
+`Web App` `Teamwork`
+
+🔗 **Demo:** https://award-app.example.com<br>
+👤 **Username:** `demo`<br>
+🔑 **Password:** `Demo@1234`
+
+### 🔐 Roles & Permissions Management
+Role-based access control with role create, edit and delete,
+card view and light/dark mode.
+`Nuxt` `Vue` `FastAPI` `RBAC`
+
+🔗 **Demo:** https://rbac.example.com<br>
+👤 **Username:** `demo`<br>
+🔑 **Password:** `Demo@1234`
+
+### 👥 User Group Management
+User groups with filters, card and list views, and full CRUD.
+`Nuxt` `Vue` `REST API`
+
+🔗 **Demo:** https://user-groups.example.com<br>
+👤 **Username:** `demo`<br>
+🔑 **Password:** `Demo@1234`
+
+### 📝 Rich Text Editor Component
+Reusable editor with uploads, AI completion and SSR support.
+`Nuxt UI` `Tiptap`
+
+🔗 **Demo:** https://editor.example.com<br>
+👤 **Username:** `demo`<br>
+🔑 **Password:** `Demo@1234`
+
+### 🔽 Reusable Select Component
+One select component for both local and API data.
+`Vue` `Nuxt UI`
+
+🔗 **Demo:** https://select.example.com<br>
+👤 **Username:** `demo`<br>
+🔑 **Password:** `Demo@1234`
+
+---
+
 ## 🎓 Education
 
 | 📘 Program | 🏫 Institution |

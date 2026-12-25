@@ -1,88 +1,93 @@
-# Hi, I'm Ny Rithy 👋
+<div align="center">
 
-**IT Developer & Systems Specialist** based in Phnom Penh, Cambodia 🇰🇭  
-Building web applications, automated business workflows, and reliable IT systems.
+# 👋 Hi, I'm Ny Rithy
 
----
+### Full Stack Developer · IT Technician
 
-### 🧑‍💻 About Me
-I am an IT Developer with a Bachelor's degree in Information Technology and **3+ years of hands-on experience** spanning full-stack web development, technical system support, and business data workflows. 
+📍 Phnom Penh, Cambodia
 
-- 🔭 Currently focused on **Full-Stack Web Development**, **API & Database Integration**, and **AI Automations**
-- 🛠️ Experienced in supporting production business software (POS, Inventory, School Management, and Reporting Systems)
-- 🤝 Skilled at bridging technical engineering with direct client support and team collaboration
-- ⚡ Interests: Researching emerging tech, reading, and fitness
+[![Telegram](https://img.shields.io/badge/Telegram-@rtyboycam-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rtyboycam)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+
+</div>
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🧑‍💻 About Me
+
+I hold a Bachelor's degree in Information Technology and have
+over 3 years of experience in web development, technical
+support and system administration.
+
+- 🚀 Building web apps with **Vue, Nuxt, FastAPI and Express**
+- 🐞 Strong debugging and problem-solving skills
+- 🤝 Teamwork on an **award-winning web application**
+- ⭐ **95% average client satisfaction** across supported systems
+
+---
+
+## 🛠️ Tech Stack
 
 **Frontend**
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![SASS](https://shields.io)
-![JavaScript](https://shields.io)
-![Vue.js](https://shields.io)
-![Nuxt](https://shields.io)
 
-**Backend & APIs**
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![Django](https://shields.io)
-![Node.js](https://shields.io)
-![Express.js](https://shields.io)
+![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,vue,nuxtjs)
 
-**Databases & Reporting**
-![MySQL](https://shields.io)
-![MongoDB](https://shields.io)
-![Data Analysis](https://shields.io)
+**Backend**
 
-**DevOps, Infrastructure & AI**
-![Docker](https://shields.io)
-![Git](https://shields.io)
-![Cloud & Hosting](https://shields.io)
-![AI Automation](https://shields.io)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,py,fastapi)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=mysql,mongodb)
+
+**DevOps & Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker)
 
 ---
 
-### 🚀 Featured Projects
+## 💼 Experience
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Developer Portfolio** | Personal portfolio showcasing web applications, technical systems, and case studies. | Nuxt, Vue, Tailwind CSS | [Live Demo](https://riththydragon.site) |
-| **Telegram Bot System** | Automated Telegram bot integrated with a backend system for streamlined workflows. | Python, Django, Telegram API | [Source Code](https://github.com) |
-| **IT Content & Nuxt Docs** | Structured technical documentation and IT content hub built with Vue/Nuxt. | Vue, Nuxt, Markdown | [Source Code](https://github.com) |
+### 🔹 IT Technician & Software/WebApp Developer
+**One Click Solution** · Phnom Penh
 
----
+- Develop frontend and backend features for web apps in a team
+- Support school, POS and inventory systems with clients
+- Install and configure software, hardware, networks and remote access
+- Design system reports and report builders
 
-### 📊 GitHub Stats
+### 🔹 General Administrative Officer & IT Technician
+**Legal Code Center (Nitekram Central)** · Phnom Penh
 
-<p align="left">
-  <img src="https://vercel.app" alt="rithydragon's GitHub stats" height="165" />
-  <img src="https://vercel.app" alt="Top Languages" height="165" />
-</p>
-
----
-
-### 💼 Experience Highlights
-
-- **IT Technician & Software/WebApp Developer** — *One Click Solution, Phnom Penh*
-  - Developed frontend and backend features for web applications in collaborative team environments.
-  - Built custom hardware/system reports, designed report builders, and deployed POS, Inventory, and School systems.
-  - Provided on-site and remote technical troubleshooting, networking, and system maintenance for clients.
-- **General Administrative Officer & IT Technician** — *Legal Code Center (Nitekram Central), Phnom Penh*
-  - Managed administrative data workflows, stakeholder coordination, and digital certificate generation.
+- Managed documents, data entry and daily workflows
+- Coordinated schedules and online meetings with stakeholders
+- Designed and distributed trainee certificates
 
 ---
 
-### 🎓 Education
-- **Bachelor of Information Technology** — *Industrial Technical Institute (ITI), Phnom Penh*
-- **Business Data Analysis & Application** — *Preah Kossomak Polytechnic Institute (PPI)*
+## 🎓 Education
+
+| 📘 Program | 🏫 Institution |
+|---|---|
+| Bachelor of Information Technology | Preah Kossomak Polytechnic Institute |
+| Business Data Analysis & Application (2026) | Industrial Technical Institute |
+| English & Computer (2017–2019) | ISET |
 
 ---
 
-### 📫 Connect With Me
+## 🌱 Current Focus
 
-[![Portfolio](https://shields.io)](https://riththydragon.site)
-[![Email](https://shields.io)](mailto:thynydragon@gmail.com)
-[![Telegram](https://shields.io)](https://t.me)
+- 📊 Business data analysis
+- 🔌 API and database integration for business applications
+
+---
+
+<div align="center">
+
+### 📫 Let's Connect
+
+Open to collaboration and new opportunities.
+
+⭐ *Thanks for visiting my profile!*
+
+</div>

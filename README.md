@@ -77,7 +77,7 @@ Built together with a team.
 👤 **Username:** `rithy`<br>
 🔑 **Password:** `riththydemo`
 
-### 🔐 Roles & Permissions Management
+<!-- ### 🔐 Roles & Permissions Management
 Role-based access control with role create, edit and delete,
 card view and light/dark mode.
 `Nuxt` `Vue` `FastAPI` `RBAC`
@@ -110,7 +110,7 @@ One select component for both local and API data.
 👤 **Username:** `demo`<br>
 🔑 **Password:** `Demo@1234`
 
----
+--- -->
 
 ## 🎓 Education
 

@@ -7,7 +7,7 @@
 📍 Phnom Penh, Cambodia
 
 [![Telegram](https://img.shields.io/badge/Telegram-@rtyboycam-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rtyboycam)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riththy.learn@gmail.com)
 
 </div>
 

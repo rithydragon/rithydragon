@@ -69,13 +69,13 @@ support and system administration.
 
 > ℹ️ Sample links and demo logins for illustration only.
 
-### 🏆 Award-Winning Web Application
+### 🏆 Class Management System
 Built together with a team.
 `Web App` `Teamwork`
 
-🔗 **Demo:** https://award-app.example.com<br>
-👤 **Username:** `demo`<br>
-🔑 **Password:** `Demo@1234`
+🔗 **Demo:** [https://award-app.example.com](https://nokortechclass.app.riththydragon.site/)<br>
+👤 **Username:** `rithy`<br>
+🔑 **Password:** `riththydemo`
 
 ### 🔐 Roles & Permissions Management
 Role-based access control with role create, edit and delete,

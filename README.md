@@ -73,7 +73,7 @@ support and system administration.
 Built together with a team.
 `Web App` `Teamwork`
 
-🔗 **Demo:** [https://award-app.example.com](https://nokortechclass.app.riththydragon.site/)<br>
+🔗 **Demo:** [https://nokortechclass.app.riththydragon.site](https://nokortechclass.app.riththydragon.site/)<br>
 👤 **Username:** `rithy`<br>
 🔑 **Password:** `riththydemo`
 

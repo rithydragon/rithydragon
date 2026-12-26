@@ -27,23 +27,21 @@ support and system administration.
 ---
 
 ## 🛠️ Tech Stack
+**DevOps & Tools**
 
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,vue,nuxtjs)
-
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,py,fastapi)
+![Tools](https://skillicons.dev/icons?i=git,github,docker)
 
 **Database**
 
 ![Database](https://skillicons.dev/icons?i=mysql,mongodb)
 
-**DevOps & Tools**
+**Backend**
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,py,fastapi)
 
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,vue,nuxtjs)
 ---
 
 ## 💼 Experience
